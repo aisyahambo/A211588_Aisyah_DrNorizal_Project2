@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53684913621",
+    "project_id": "smartbill-f2d52",
+    "storage_bucket": "smartbill-f2d52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53684913621:android:2a2f4e6edec8fa8b3c295c",
+        "android_client_info": {
+          "package_name": "com.example.a211588_aisyah_drnorizal_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0PA_rkeT4JnAf5wYDI-oNBn81IXhmjcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
