@@ -51,4 +51,4 @@ Kotlin · Jetpack Compose · Material 3 · Navigation Compose · ViewModel · Ro
 Project 2 VSR (YouTube): https://youtu.be/YMK1NWz7LsY
 
 ## Acknowledgement
-Weather data by [Open-Meteo](https://open-meteo.com/). Tariff rates are simplified from the TNB domestic tariff (July 2025) for estimation only. AI assistance (Claude) was used to help generate and explain code, fix errors and plan features. The code was studied, tested and modified by the student.
+Weather data by [Open-Meteo](https://open-meteo.com/). Tariff rates are simplified from the TNB domestic tariff (July 2025) for estimation only. AI assistance (Claude) was used to help explain code, fix errors and plan features. The code was studied, tested and modified by the student.
